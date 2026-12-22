@@ -19,7 +19,7 @@
     "@sentry/astro": "^10.58.0",
     "@types/react-dom": "^18.2.8",
     "astro": "^5.18.1",
-    "astro-icon": "^1.1.5",
+    "astro-icon": "^1.2.0",
     "astro-seo": "^0.8.0",
     "date-fns": "^2.30.0",
     "lodash.kebabcase": "^4.1.1",
